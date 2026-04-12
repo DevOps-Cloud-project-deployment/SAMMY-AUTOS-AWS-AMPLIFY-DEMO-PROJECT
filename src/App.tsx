@@ -9,7 +9,7 @@ function App() {
   <h1 className="name">ONYEMA SAMUEL CHUKWUEBUKA</h1>
         <h2 className="title">DevOps & Cloud Engineer</h2>
         <p className="bio">
-          A passionate student focused on cloud infrastructure, automation, and scalable deployments. 
+          A passionate professionalfocused on cloud infrastructure, automation, and scalable deployments. 
           Looking for opportunities to apply my skills in real-world DevOps environments.
         </p>
       </header>
